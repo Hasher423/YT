@@ -1,4 +1,4 @@
-# 🎬 YouTube Clone - Full-Stack Video Platform
+# 🎬 YouTube Clone - Full-Stack Video Platform 
 
 A **modern MERN stack video platform** featuring real-time video uploads, streaming, user interactions, and scalable state management with **Redux**. Built to showcase full-stack skills and best practices.
 
